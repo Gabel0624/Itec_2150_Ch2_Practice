@@ -1,0 +1,40 @@
+/**
+ * @author Grayson Abel
+ */
+public abstract class Employee {
+    private String name;
+    private int id;
+    private String email;
+    private double baseSalary;
+
+    public Employee(String name, int id, String email, double baseSalary) {
+        this.name = name;
+        this.id = id;
+        this.email = email;
+        this.baseSalary = baseSalary;
+    }
+
+    // Getters
+    public String getName() { return name; }
+    public int getId() { return id; }
+    public String getEmail() { return email; }
+    public double getBaseSalary() { return baseSalary; }
+
+    // Setters
+    public void setName(String name) { this.name = name; }
+    public void setId(int id) { this.id = id; }
+    public void setEmail(String email) { this.email = email; }
+    public void setBaseSalary(double baseSalary) { this.baseSalary = baseSalary; }
+
+    // Abstract method
+    public abstract double calculateSalary();
+
+    // Common display
+    public void displayDetails() {
+        System.out.println("----- Employee -----");
+        System.out.println("Name       : " + name);
+        System.out.println("ID         : " + id);
+        System.out.println("Email      : " + email);
+        System.out.printf ("Base Salary: $%.2f%n", baseSalary);
+    }
+}
